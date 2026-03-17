@@ -1,0 +1,93 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f5f5f5;
+}
+
+.layout-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  height: 56px;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.layout-logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #1a1a2e;
+}
+
+.layout-header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.layout-status {
+  font-size: 0.75rem;
+  color: #0c0;
+}
+.layout-status:not([title="Connected"]) {
+  color: #999;
+}
+
+.layout-user select {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  background: #fff;
+}
+
+.layout-sidebar {
+  position: fixed;
+  left: 0;
+  top: 56px;
+  bottom: 0;
+  width: 200px;
+  background: #1a1a2e;
+  padding: 1rem 0;
+}
+
+.layout-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.layout-nav-item,
+.layout-nav-item-active,
+.layout-nav-item-settings {
+  padding: 0.6rem 1.25rem;
+  color: #a0a0b0;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background 0.15s, color 0.15s;
+}
+
+.layout-nav-item:hover,
+.layout-nav-item-active {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.layout-nav-item-active {
+  color: #fff;
+  border-left: 3px solid #4a90d9;
+}
+
+.layout-nav-item-settings {
+  margin-top: auto;
+}
+
+.layout-main {
+  margin-left: 200px;
+  margin-top: 56px;
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}

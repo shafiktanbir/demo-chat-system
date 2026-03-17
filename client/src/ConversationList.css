@@ -1,0 +1,160 @@
+.conversation-list-panel {
+  width: 320px;
+  min-width: 280px;
+  background: #fff;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.conversation-list-header {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.conversation-list-title {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.conversation-list-search {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.875rem;
+}
+
+.conversation-list-filters {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #eee;
+  flex-wrap: wrap;
+}
+
+.conversation-list-filters button {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.conversation-list-filters button.active {
+  background: #4a90d9;
+  color: #fff;
+  border-color: #4a90d9;
+}
+
+.conversation-list-mark-read {
+  margin-left: auto;
+}
+
+.conversation-list-new-chat {
+  background: #4a90d9;
+  color: #fff;
+  border-color: #4a90d9;
+}
+
+.conversation-list-new-chat-dropdown {
+  padding: 0.5rem;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.conversation-list-new-chat-dropdown button {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  text-align: left;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.conversation-list-new-chat-dropdown button:hover {
+  background: #f0f0f0;
+}
+
+.conversation-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.conversation-list-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.1s;
+}
+
+.conversation-list-item:hover {
+  background: #f8f8f8;
+}
+
+.conversation-list-item.active {
+  background: #e8f0fe;
+}
+
+.conversation-list-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #4a90d9;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.conversation-list-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.conversation-list-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.conversation-list-name {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.conversation-list-time {
+  font-size: 0.75rem;
+  color: #888;
+  flex-shrink: 0;
+}
+
+.conversation-list-preview {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.2rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

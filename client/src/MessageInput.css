@@ -1,0 +1,83 @@
+.message-input {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  background: #fff;
+  border-top: 1px solid #e0e0e0;
+  gap: 0.5rem;
+}
+
+.message-input-field {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.message-input-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.message-input-btn {
+  padding: 0.35rem 0.5rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 4px;
+}
+
+.message-input-btn:hover {
+  background: #f0f0f0;
+}
+
+.message-input-emoji-wrap {
+  position: relative;
+}
+
+.message-input-emoji-picker {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  margin-bottom: 4px;
+  padding: 0.5rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.25rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  z-index: 10;
+}
+
+.message-input-emoji-item {
+  padding: 0.35rem;
+  border: none;
+  background: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.message-input-emoji-item:hover {
+  background: #f0f0f0;
+}
+
+.message-input-send {
+  align-self: flex-end;
+  padding: 0.5rem 1.25rem;
+  background: #4a90d9;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.message-input-send:hover {
+  background: #3a7bc8;
+}

@@ -1,0 +1,59 @@
+.message-bubble {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+  max-width: 75%;
+}
+
+.message-bubble.own {
+  align-items: flex-end;
+  margin-left: auto;
+}
+
+.message-bubble-sender {
+  font-size: 0.75rem;
+  color: #4a90d9;
+  margin-bottom: 0.2rem;
+}
+
+.message-bubble-content {
+  padding: 0.5rem 0.75rem;
+  border-radius: 12px;
+  background: #e8e8e8;
+  position: relative;
+}
+
+.message-bubble.own .message-bubble-content {
+  background: #4a90d9;
+  color: #fff;
+}
+
+.message-bubble-text {
+  display: block;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.message-bubble-text strong {
+  font-weight: 700;
+}
+
+.message-bubble-time {
+  display: block;
+  font-size: 0.7rem;
+  color: #666;
+  margin-top: 0.25rem;
+}
+
+.message-bubble.own .message-bubble-time {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.message-bubble-image,
+.message-bubble-gif {
+  max-width: 280px;
+  max-height: 280px;
+  border-radius: 8px;
+  display: block;
+}
